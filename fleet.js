@@ -11,7 +11,7 @@ class Vehicle {
     // Method to update mileage
     drive(distance) { //distance is the parameter 
        this.mileage += distance; //+= adds the distance to the mileage property of the object
-       console.log(`${this.type} drove ${distance} miles. Total mileage is now ${this.mileage} miles.`);
+       console.log(`${this.type} drove ${distance} miles. Total mileage is: ${this.mileage} miles.`);
     }
 
 
