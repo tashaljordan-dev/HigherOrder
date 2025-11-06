@@ -1,29 +1,23 @@
 class Vehicle {
-    constructor(type, make, model, year, mileage = 0) {
+    constructor(type, make, model, year, mileage = 0) { //default values go at the end 
         this.type = type;
         this.make = make;
         this.model = model;
         this.year = year;
-        this.mileage = mileage;
+        this.mileage = mileage; // property of the object even tho it is a default 
+    }
+//finished with Task 1 
+//methods: modify your code 
+    // Method to update mileage
+    drive(distance) { //distance is the parameter 
+       this.mileage += distance; //+= adds the distance to the mileage property of the object
+       console.log(`${this.type} drove ${distance} miles. Total mileage is now ${this.mileage} miles.`);
     }
 
-    // Method to update mileage
-    drive(distance) {
-        if (distance > 0) {
-            this.mileage += distance;
-            console.log(`${this.type} drove ${distance} miles. Total mileage is now ${this.mileage} miles.`);
-        } else {
-            console.log('Distance must be a positive number.');
-        }
-    }
 
     // Method to display vehicle details
-    getDetails() {
-        return `Vehicle Type: ${this.type}
-Make: ${this.make}
-Model: ${this.model}
-Year: ${this.year}
-Mileage: ${this.mileage} miles`;
+    getDetails() {      
+        return `${this.type} ${this.make} ${this.model} ${this.year} ${this.mileage}`;
     }
 }
 
